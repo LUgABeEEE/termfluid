@@ -1,6 +1,6 @@
 # termfluid
 
-[![CI](https://github.com/LUgABeEEE/termfluid/actions/workflows/ci.yml/badge.svg)](https://github.com/LUgABeEEE/termfluid/actions/workflows/ci.yml) · MIT · 纯 Python 标准库 · [English summary](#english-summary)
+[![CI](https://github.com/LUgABeEEE/termfluid/actions/workflows/ci.yml/badge.svg)](https://github.com/LUgABeEEE/termfluid/actions/workflows/ci.yml) · MITNC-1.0 · 纯 Python 标准库 · [English summary](#english-summary)
 
 一个只用 **ASCII 字符** 和 **终端鼠标事件** 做的命令行流体玩具。
 
@@ -213,9 +213,9 @@ character grid before being mapped to the eight density levels. The browser
 demo in [`demo.html`](demo.html) replays nine seconds of the same engine.
 
 `python -m unittest discover -s tests` runs 37 tests (engine, parser, rendering,
-CLI). Licensed MIT.
+CLI). Licensed under the MIT + NO CLAUDE License (MITNC-1.0).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
 
