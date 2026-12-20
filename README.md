@@ -1,6 +1,7 @@
 # termfluid
 
 [![CI](https://github.com/LUgABeEEE/termfluid/actions/workflows/ci.yml/badge.svg)](https://github.com/LUgABeEEE/termfluid/actions/workflows/ci.yml) · MITNC-1.0 · 纯 Python 标准库 · [English summary](#english-summary)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 一个只用 **ASCII 字符** 和 **终端鼠标事件** 做的命令行流体玩具。
 
